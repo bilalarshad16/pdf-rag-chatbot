@@ -60,7 +60,7 @@ def generate_answer(prompt, tokenizer, model):
         do_sample=False,
         num_beams=4,
         length_penalty=1.5,
-        early_stopping=True
+        early_stopping=True 
     )
 
     answer = tokenizer.decode(outputs[0], skip_special_tokens=True)
